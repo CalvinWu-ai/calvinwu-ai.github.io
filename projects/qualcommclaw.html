@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>QualcommClaw | Runxiong Wu</title>
+  <meta name="description" content="Qwen 3.6, served by vLLM on an RTX 5090 workstation, drives a physical four-wheel rover using onboard camera observations.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap bar-content">
+    <a class="site-name" href="../index.html">Runxiong Wu</a>
+    <nav aria-label="Main navigation"><a href="../index.html#research">Research</a><a href="../index.html#publications">Publications</a><a href="../index.html#projects">Projects</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap detail">
+  <div class="breadcrumb"><a href="../index.html#projects">All projects</a></div>
+  <header class="project-intro">
+    <h1>QualcommClaw</h1>
+    <p class="project-lead"><strong>Qwen 3.6</strong> drives Peter, our four-wheel rover. We serve the model with <strong>vLLM</strong> on an RTX 5090 workstation. Qwen uses observations from Peter’s onboard camera to choose the rover’s next move.</p>
+    <div class="inline-actions"><a href="https://sites.google.com/wisc.edu/qualcommclaw/home?pli=1&amp;authuser=0">Project website</a><a href="../assets/files/qualcommclaw-research-poster.pdf">Research poster (PDF)</a></div>
+  </header>
+  <section class="detail-section" id="demonstration">
+    <h2>Bottle-search demonstration</h2>
+    <p>The bottle starts behind Peter, outside the camera’s view. In this run, Qwen directs the rover to turn, find the bottle, approach it, and stop nearby.</p>
+    <figure class="demo-video">
+      <video controls playsinline preload="metadata" poster="../assets/images/rover-video-poster.webp" aria-label="Peter searching for and approaching a water bottle">
+        <source src="../assets/video/qualcommclaw-bottle-mission.mp4" type="video/mp4">
+        <track kind="captions" srclang="en" label="English descriptions" src="../assets/video/qualcommclaw.vtt">
+      </video>
+      <figcaption><span>Onboard camera footage · 32 seconds</span><a href="../assets/video/qualcommclaw-bottle-mission.mp4">Open video (MP4)</a></figcaption>
+    </figure>
+  </section>
+  <section class="detail-section">
+    <h2>Rover control and calibration</h2>
+    <p>Peter sends a camera observation to the workstation over Wi-Fi. Qwen chooses a short action, such as a turn or a forward step. On the rover, a RUBIK Pi 3 relays the command to an ESP32 motor controller. After moving, Peter takes another observation.</p>
+    <p>In one calibration trial, Peter turned about 40° in response to a 90° command. After a human correction, the repeated command produced a turn of about 90°. Peter used the saved calibration in the bottle search.</p>
+  </section>
+  <p class="project-note"><strong>Recognition.</strong> Honorable Mention at the N+1 Symposium and third place in the INFORMS STEM SPARK K–12 Poster Competition (2026).</p>
+  <div class="related"><span>In simulation</span><a href="roomcast.html">Roomcast and Peter’s digital twin</a></div>
+</main>
+<footer class="wrap page-foot"><span>Runxiong Wu · University of Wisconsin–Madison</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

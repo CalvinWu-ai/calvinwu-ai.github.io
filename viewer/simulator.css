@@ -1,0 +1,33 @@
+.simulator { max-width: 1030px; padding-top: clamp(1.2rem,2.8vw,2.2rem); padding-bottom: 2rem; }
+.sim-header { margin: .85rem 0 1rem; }
+.sim-header h1 { font-size: clamp(1.8rem,3.4vw,2.45rem); }
+.sim-header p { margin-top: .4rem; max-width: 83ch; color: var(--body); font-size: .98rem; }
+#driving { border: 1px solid var(--line); border-radius: 7px; overflow: hidden; background: #fff; }
+.sim-toolbar, .sim-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem 1rem; justify-content: flex-start; padding: .55rem .75rem; background: var(--surface); }
+.sim-toolbar { border-bottom: 1px solid var(--line); }
+.sim-toolbar label { display: inline-flex; align-items: center; gap: .45rem; color: var(--body); font-size: .85rem; }
+.sim-toolbar select, .simulator button { min-height: 38px; border: 1px solid #abb7c3; border-radius: 5px; background: white; color: var(--ink); font: 550 .87rem/1.3 "DM Sans", sans-serif; padding: .38rem .7rem; }
+.sim-toolbar select { padding-right: 1.7rem; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath fill='none' stroke='%23465360' stroke-width='1.6' d='m2 4 4 4 4-4'/%3E%3C/svg%3E"); background-position: right .45rem center; background-repeat: no-repeat; }
+.simulator button { cursor: pointer; touch-action: manipulation; }
+#drive-reset { margin-left: auto; }
+.simulator button:hover:not(:disabled), .simulator button.held { border-color: var(--link); color: var(--link); background: #eef5fb; }
+.simulator button:disabled { opacity: .55; cursor: default; }
+.drive-stage { position: relative; height: clamp(280px,54vh,530px); overflow: hidden; background: #394653 url("../assets/images/roomcast-cutaway.webp") center / contain no-repeat; }
+#drive-canvas { position: absolute; inset: 0; }
+#drive-canvas canvas { display: block; width: 100%; height: 100%; touch-action: none; outline-offset: -3px; }
+#drive-loading { position: absolute; background: #fff; color: #25323e; padding: .55rem .8rem; border-radius: 4px; bottom: .8rem; left: .8rem; right: auto; max-width: calc(100% - 1.6rem); font-size: .9rem; }
+.sim-controls { justify-content: space-between; border-block: 1px solid var(--line); }
+.drive-pad, .drive-readouts { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.drive-pad button { min-width: 56px; user-select: none; -webkit-user-select: none; touch-action: none; }
+.drive-readouts { color: var(--muted); gap: .8rem; font-size: .81rem; font-variant-numeric: tabular-nums; }
+.drive-readouts b { font-weight: 570; color: var(--body); }
+#drive-status { display: block; padding: .35rem .75rem; color: var(--muted); font-size: .85rem; }
+#drive-status.contact { color: #824012; }
+.sim-note { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; color: var(--muted); font-size: .85rem; margin-top: .7rem; }
+@media (max-width: 600px) {
+  .sim-toolbar, .sim-controls { gap: .4rem .55rem; padding: .48rem; }
+  .drive-pad { gap: .3rem; }
+  .drive-pad button { min-width: 0; padding-inline: .58rem; }
+  #drive-reset { margin-left: 0; }
+  .drive-stage { height: clamp(245px,43vh,400px); }
+}

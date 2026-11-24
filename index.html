@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Runxiong Wu | Research, Publications, and Projects</title>
+  <meta name="description" content="Runxiong Wu’s research interests at UW–Madison include large-scale distributed optimization, simulation and design optimization, agentic AI, and efficient on-device AI.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap bar-content">
+    <a class="site-name" href="#top">Runxiong Wu</a>
+    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap profile-page">
+  <aside class="profile" aria-labelledby="profile-title">
+    <div class="profile-heading">
+      <div class="avatar"><img src="assets/images/runxiong-wu-portrait.webp" width="1120" height="1493" alt="Runxiong Wu" fetchpriority="high"></div>
+      <div><h1 id="profile-title">Runxiong Wu</h1>
+        <p class="role">Ph.D. student in Industrial Engineering</p>
+        <p class="university">University of Wisconsin–Madison</p>
+      </div>
+    </div>
+    <a class="cv-button" href="assets/files/runxiong-wu-cv.pdf" download="Runxiong-Wu-CV.pdf">Download CV (PDF)</a>
+    <div class="contacts" id="contact">
+      <a class="email" href="mailto:calvin.wu@wisc.edu">calvin.wu@wisc.edu</a>
+      <div class="profile-links"><a href="https://scholar.google.com/citations?user=ejWkKnoAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/CalvinWu-ai">GitHub (@CalvinWu-ai)</a><a href="https://www.linkedin.com/in/runxiong-wu-3a1425340/">LinkedIn</a></div>
+    </div>
+  </aside>
+  <div class="overview">
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>I’m Calvin Wu, a PhD student in industrial engineering at UW–Madison. I started out in statistics, then studied electrical and computer engineering at UC Davis before coming to Madison. My doctoral work focuses on optimization. I’m especially interested in how AI agents can help engineers make manufacturing decisions and how to run models efficiently on small devices. I enjoy hands-on projects. Recently, I’ve tuned kernels for training language models and built a 3D model of my living room from iPhone scans.</p>
+    </section>
+    <section id="research" class="research home-section" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research Interests</h2>
+      <h3>Optimization</h3>
+      <p>I study large-scale distributed optimization, simulation-based optimization, and the optimal design of engineering systems.</p>
+      <h3>Agentic AI</h3>
+      <p>Powerful foundation models still struggle to solve real engineering problems on their own. I study how AI agents can use engineering tools to test proposed solutions against design requirements and improve them based on the results.</p>
+      <h3>Efficient on-device AI</h3>
+      <p>I study how to run AI models efficiently on phones, embedded systems, and workstations when privacy or security requirements keep data local.</p>
+      <p class="award">In 2026, Chengpo Yan and I won <strong>first place</strong> in the <a href="https://trainium-frontier.devpost.com/">AWS Trainium Frontier Competition</a> (US$25,000 team prize) for optimizing language models and custom kernels within a four-hour training budget.</p>
+    </section>
+    <section id="publications" class="home-section" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Recent Publications</h2>
+      <ol class="citations">
+      <li class="citation">
+        <time datetime="2026-06">Jun 2026</time>
+        <div><h3><a href="https://openreview.net/forum?id=kLhxBDa2yD">On the Relationship Between CoCoA and ADMM for Distributed Empirical Risk Minimization</a></h3>
+          <p class="authors"><strong>Runxiong Wu</strong> and Andi Wang.</p>
+          <p class="publication-venue"><cite>Transactions on Machine Learning Research</cite> (TMLR).</p></div>
+      </li>
+      <li class="citation">
+        <time datetime="2026-04">Apr 2026</time>
+        <div><h3><a href="https://openreview.net/pdf?id=HZYuyNkBdD">Communication-Efficient Decentralized Optimization via Double-Communication Symmetric ADMM</a></h3>
+          <p class="authors">Jinrui Huang, Xueqin Wang, Dong Liu, Jingguo Lan, and <strong>Runxiong Wu</strong><sup>†</sup>.</p>
+          <p class="publication-venue"><cite>International Conference on Learning Representations</cite> (ICLR).</p></div>
+      </li>
+      <li class="citation">
+        <time datetime="2026">2026 issue</time>
+        <div><h3><a href="https://doi.org/10.1080/10618600.2025.2571161">Optimal Sparse Sliced Inverse Regression via Random Projection</a></h3>
+          <p class="authors">Jia Zhang<sup>*</sup>, <strong>Runxiong Wu</strong><sup>*</sup>, and Xin Chen.</p>
+          <p class="publication-venue"><cite>Journal of Computational and Graphical Statistics</cite>, 35(2), 782–794. First published online in December 2025.</p></div>
+      </li>
+      </ol>
+      <p class="author-key"><span>† Corresponding author</span><span>* Equal contribution</span></p>
+    </section>
+    <section id="projects" class="home-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article class="project-row">
+        <a class="project-thumb rover-thumb" href="projects/qualcommclaw.html" aria-label="QualcommClaw project"><img src="assets/images/qualcommclaw-rover.webp" width="1199" height="900" alt="Peter, the four-wheel QualcommClaw rover, on a workbench." loading="lazy"></a>
+        <div><h3><a href="projects/qualcommclaw.html">QualcommClaw</a></h3>
+          <p><strong>Qwen 3.6</strong>, served by <strong>vLLM</strong>, drives our four-wheel rover, Peter. Using feedback from its camera, Qwen decides when to turn, approach a water bottle, and stop.</p>
+          <div class="row-links"><a href="projects/qualcommclaw.html#demonstration">Watch the rover demonstration</a></div></div>
+      </article>
+      <article class="project-row">
+        <a class="project-thumb room-thumb" href="projects/roomcast.html" aria-label="Roomcast project"><img src="assets/images/roomcast-cutaway.webp" width="820" height="697" alt="Cutaway of the reconstructed living room." loading="lazy"></a>
+        <div><h3><a href="projects/roomcast.html">Roomcast</a></h3>
+          <p>We collected color images, LiDAR depth, and camera poses with an <strong>iPhone</strong>. We used an <strong>AI agent</strong> to build an end-to-end pipeline that turns those recordings into an editable 3D room in Blender.</p>
+          <div class="row-links"><a href="projects/roomcast.html#comparison">Compare photo and render</a><a href="viewer/index.html">Drive the digital twin</a></div></div>
+      </article>
+    </section>
+  </div>
+</main>
+<footer class="wrap page-foot"><span>Runxiong Wu · University of Wisconsin–Madison</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

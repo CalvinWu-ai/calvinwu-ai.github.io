@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>Roomcast Driving Simulator | Runxiong Wu</title>
+<meta name="description" content="Manually drive Peter’s four-wheel MuJoCo model in a reconstructed living room.">
+<link rel="icon" href="../assets/favicon.png" type="image/png"><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="simulator.css">
+<script type="module" src="simulator.js"></script></head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap bar-content">
+    <a class="site-name" href="../index.html">Runxiong Wu</a>
+    <nav aria-label="Main navigation"><a href="../index.html#research">Research</a><a href="../index.html#publications">Publications</a><a href="../index.html#projects">Projects</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap simulator">
+<div class="breadcrumb"><a href="../index.html#projects">Projects</a><span aria-hidden="true">/</span><a href="../projects/roomcast.html">Roomcast</a></div>
+<header class="sim-header"><h1>Roomcast driving simulator</h1><p id="sim-help">Hold a direction button to drive Peter, or select the scene and use W, A, S, D. Release to brake.</p></header>
+<section id="driving" aria-label="Roomcast driving simulator">
+<div class="sim-toolbar"><label>Camera <select id="drive-camera"><option value="follow">Follow rover</option><option value="car">Rover camera</option><option value="overhead">Bird’s-eye</option><option value="orbit">Room overview</option></select></label>
+<label>Speed <select id="drive-speed"><option value="0.3">Slow</option><option value="0.5" selected>Normal</option></select></label>
+<button id="drive-reset" disabled>Reset</button><button id="drive-save" disabled>Save run</button></div>
+<div class="drive-stage"><div id="drive-canvas"></div><div id="drive-loading" role="status">Loading the room and MuJoCo physics…</div></div>
+<div class="sim-controls"><div class="drive-pad" role="group" aria-label="Hold a button to drive"><button data-drive="left" disabled>Left</button><button data-drive="forward" disabled>Forward</button><button id="drive-stop">Stop</button><button data-drive="reverse" disabled>Reverse</button><button data-drive="right" disabled>Right</button></div>
+<div class="drive-readouts"><span>Heading <b id="drive-heading">—</b></span><span>Time <b id="drive-time">—</b></span></div></div>
+<output id="drive-status" aria-live="off">Starting simulator…</output>
+</section>
+<noscript><p>Enable JavaScript to drive Peter, or follow the room comparison link below.</p></noscript>
+<div class="sim-note"><span>MuJoCo simulation with estimated motion parameters.</span><a id="plan-link" href="index.html?view=plan">Lightweight overhead view</a><a href="../projects/roomcast.html#comparison">Compare the room photo and render</a></div>
+</main></body></html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Roomcast | Runxiong Wu</title>
+  <meta name="description" content="We collected iPhone images, LiDAR depth, and camera poses and used an AI agent to build an end-to-end room reconstruction pipeline for Blender and rover simulation.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap bar-content">
+    <a class="site-name" href="../index.html">Runxiong Wu</a>
+    <nav aria-label="Main navigation"><a href="../index.html#research">Research</a><a href="../index.html#publications">Publications</a><a href="../index.html#projects">Projects</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap detail">
+  <div class="breadcrumb"><a href="../index.html#projects">All projects</a></div>
+  <header class="project-intro">
+    <h1>Roomcast</h1>
+    <p class="project-lead">We scanned the living room with our <strong>iPhone</strong> app, recording color images, LiDAR depth maps, and camera poses. We then used an <strong>AI agent</strong> to build the end-to-end reconstruction pipeline, from selecting camera views to producing an editable Blender model of the room and its furniture.</p>
+    <div class="inline-actions"><a href="../viewer/index.html">Open driving simulator</a></div>
+  </header>
+  <section class="detail-section" id="comparison">
+    <h2>Photo and reconstruction</h2>
+    <p>The reconstruction used 223 of 283 recorded views. We checked the furniture against reference photos and rendered the model from the camera pose of iPhone frame 192. The TV, desk, and chair can be compared from the same viewpoint below.</p>
+    <div class="pair">
+      <figure><img src="../assets/images/roomcast-real.webp" width="600" height="800" alt="iPhone photo showing a TV on the left, a desk by the window, and an office chair." fetchpriority="high"><figcaption>iPhone photograph · frame 192</figcaption></figure>
+      <figure><img src="../assets/images/roomcast-virtual.webp" width="600" height="800" alt="Blender render from the matching camera pose showing the modeled TV, desk, and chair." fetchpriority="high"><figcaption>Blender render · same camera pose</figcaption></figure>
+    </div>
+  </section>
+  <section class="detail-section twin">
+    <div><h2>Rover digital twin</h2>
+      <p>Peter’s model has four wheels and a forward-facing camera. In the <a href="../viewer/index.html">driving simulator</a>, you can steer it around furniture and switch between the rover camera and an overhead view. The simulation uses estimated motion parameters.</p>
+    </div>
+    <figure><img src="../assets/images/peter-twin.webp" width="680" height="510" alt="Model of Peter with four wheels, a forward-facing camera, and stacked electronics." loading="lazy"><figcaption>Peter’s rover model</figcaption></figure>
+  </section>
+  <div class="related"><span>Physical rover</span><a href="qualcommclaw.html">QualcommClaw</a></div>
+</main>
+<footer class="wrap page-foot"><span>Runxiong Wu · University of Wisconsin–Madison</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
